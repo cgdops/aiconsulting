@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "by Christian Gomez",
+    "description": "",
+    "home_page_url": "https://cgdops.github.io/aiconsulting",
+    "feed_url": "https://cgdops.github.io/aiconsulting/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Christian Gomez"
+    },
+    "items": [
+        {
+            "id": "https://cgdops.github.io/aiconsulting/hello-world/",
+            "url": "https://cgdops.github.io/aiconsulting/hello-world/",
+            "title": "Hello World!",
+            "summary": "This is my first post. I'm testing Publii for publishing static content to the web.",
+            "content_html": "\n  <p>\n    This is my first post.\n  </p>\n\n  <p>\n    I'm testing Publii for publishing static content to the web.\n  </p>",
+            "author": {
+                "name": "Christian Gomez"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-03-18T23:20:02-04:00",
+            "date_modified": "2026-03-18T23:20:02-04:00"
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>by Christian Gomez</title>
+    <link href="https://cgdops.github.io/aiconsulting/feed.xml" rel="self" />
+    <link href="https://cgdops.github.io/aiconsulting" />
+    <updated>2026-03-18T23:20:02-04:00</updated>
+    <author>
+        <name>Christian Gomez</name>
+    </author>
+    <id>https://cgdops.github.io/aiconsulting</id>
+
+    <entry>
+        <title>Hello World!</title>
+        <author>
+            <name>Christian Gomez</name>
+        </author>
+        <link href="https://cgdops.github.io/aiconsulting/hello-world/"/>
+        <id>https://cgdops.github.io/aiconsulting/hello-world/</id>
+
+        <updated>2026-03-18T23:20:02-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    This is my first post. I'm testing Publii for publishing static content to the web.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    This is my first post.
+  </p>
+
+  <p>
+    I'm testing Publii for publishing static content to the web.
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
